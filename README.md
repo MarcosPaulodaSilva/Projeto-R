@@ -1,17 +1,9 @@
 # Projeto R — repositório histórico
 
-⚠️ **Este repositório não é mais o repositório oficial de desenvolvimento do jogo.**
+> **O desenvolvimento atual do Projeto R está no [Godot-game](https://github.com/MarcosPaulodaSilva/Godot-game).** Este repositório preserva uma etapa histórica do jogo.
 
-O projeto Unity ativo foi migrado para:
-
-`MarcosPaulodaSilva/Projeto-R-2026-10-06_00-13-56`
-
-Nesse novo repositório, a raiz já é diretamente o projeto Unity (`Assets/`, `Packages/`, `ProjectSettings/`).
+O projeto passou desta origem para o [snapshot Unity](https://github.com/MarcosPaulodaSilva/Projeto-R-2026-10-06_00-13-56) e depois para Godot. O snapshot preserva o layout de projeto Unity na raiz, com `Assets/`, `Packages/` e `ProjectSettings/`.
 
 ## Uso deste repositório
 
-Este repositório permanece apenas como histórico/origem da migração e referência de decisões anteriores.
-
-**Não iniciar novas implementações, gameplay, assets ou refatorações aqui.**
-
-Para continuar o jogo, use sempre a `main` de `MarcosPaulodaSilva/Projeto-R-2026-10-06_00-13-56`.
+Este repositório fica como referência de decisões, materiais e histórico da primeira migração. Para continuar o jogo, use a branch `main` do [Godot-game](https://github.com/MarcosPaulodaSilva/Godot-game).
